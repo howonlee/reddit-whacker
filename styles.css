@@ -1,0 +1,8 @@
+/* Hide typed media posts before JavaScript runs to avoid a flash in the feed. */
+shreddit-post[post-type="image"],
+shreddit-post[post-type="gallery"],
+shreddit-post[post-type="video"],
+shreddit-post[post-type="gif"],
+.reddit-media-whacker-hidden {
+  display: none !important;
+}
